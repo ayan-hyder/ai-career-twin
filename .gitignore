@@ -1,0 +1,42 @@
+# Raw Kaggle Datasets (Excludable massive folders)
+dataset/
+datasets/
+dataset_OFFLINE/
+
+# Python Virtual Environments
+.venv/
+venv/
+ENV/
+env/
+
+# Python caching & byte-code
+__pycache__/
+*.py[cod]
+*$py.class
+.ipynb_checkpoints/
+
+# Testing & Linting caches
+.pytest_cache/
+.cache/
+cache/
+.eslintcache
+.ruff_cache/
+
+# User reports & transient uploads (Gitignored)
+reports/
+processed/Ayan_Resume_*.pdf
+processed/test_resume_alice.pdf
+processed/user_history.json
+processed/salary_features_clean.csv
+
+# Logging
+logs/
+*.log
+
+# OS metadata
+.DS_Store
+Thumbs.db
+
+# Exclude raw CSV files but track compiled prediction lookups
+*.csv
+!processed/jobs_cleaned.csv

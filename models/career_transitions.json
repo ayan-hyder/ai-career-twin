@@ -1,0 +1,1343 @@
+{
+    "Claims Examiner": {
+        "Personal Auto Underwriter": 1.0
+    },
+    "Personal Auto Underwriter": {
+        "Commercial Auto Underwriter": 1.0
+    },
+    "Commercial Auto Underwriter": {
+        "Mortgage Underwriter": 1.0
+    },
+    "Mortgage Underwriter": {
+        "Accounts Receivable Clerk": 1.0
+    },
+    "Accounts Receivable Clerk": {
+        "Accountant": 1.0
+    },
+    "Staff Auditor Ii": {
+        "Accountant": 1.0
+    },
+    "Accountant": {
+        "Tax Analyst": 0.077,
+        "Senior Manager": 0.077,
+        "Project Administrator": 0.077,
+        "Auditor Ii": 0.077,
+        "Senior Financial Analyst": 0.077,
+        "Accounts Receivable & Collection Manager": 0.077,
+        "Accounting Software Consultant": 0.077,
+        "Accounting Manager": 0.154,
+        "Corporate Tax Analyst": 0.077,
+        "Chief, Accounts Payable Branch": 0.077,
+        "Resource Advisor": 0.077,
+        "Accounting And Finance Supervisor": 0.077
+    },
+    "Tax Analyst": {
+        "Accountant": 1.0
+    },
+    "Installation/Service Technician": {
+        "It Technician/Qa Tester": 1.0
+    },
+    "It Technician/Qa Tester": {
+        "Engineering Systems Installer": 1.0
+    },
+    "Project Manager": {
+        "Instrument Technician": 0.143,
+        "System Technology Specialist": 0.143,
+        "Engineering Manager/Senior Mechanical Designer": 0.143,
+        "Engineering Manager": 0.143,
+        "Electrical Superintendent": 0.143,
+        "Business Client Relationship Manager": 0.143,
+        "Owner": 0.143
+    },
+    "Instrument Technician": {
+        "Engineering Technician": 1.0
+    },
+    "Online Course Instructor": {
+        "Accountant": 1.0
+    },
+    "Intern": {
+        "Associate Consultant": 0.091,
+        "Research Assistant": 0.181,
+        "Gearbox Design": 0.091,
+        "Front Office Officer": 0.091,
+        "Facility Engineer": 0.091,
+        "Assistant Professor": 0.091,
+        "Junior Engineer": 0.091,
+        "Information Technology Support": 0.091,
+        "Data Programmer": 0.091,
+        "Accountant": 0.091
+    },
+    "Manufacturing Lead": {
+        "Engineering Technician": 1.0
+    },
+    "Engineering Technician": {
+        "Consultant": 0.333,
+        "Senior Engineering Technician": 0.333,
+        "Engineering Technician/ Field Service": 0.333
+    },
+    "Consultant": {
+        "Engineering Technician": 0.333,
+        "Accountant": 0.333,
+        "Operational Excellence Lead, Google Express": 0.333
+    },
+    "Financial Analyst": {
+        "Accountant": 0.5,
+        "Revenue Cycle Analyst": 0.5
+    },
+    "Senior Engineering Technician": {
+        "Engineering Technician": 1.0
+    },
+    "Material/Production Planner": {
+        "Production Control Analyst": 1.0
+    },
+    "Production Control Analyst": {
+        "Logistics Coordinator / Sr. Lab Technician": 1.0
+    },
+    "Logistics Coordinator / Sr. Lab Technician": {
+        "Operating Engineer / Test Technician": 1.0
+    },
+    "Operating Engineer / Test Technician": {
+        "Mechanical Technician": 1.0
+    },
+    "Mechanical Technician": {
+        "Equipment Engineering Technician": 1.0
+    },
+    "Software Engineer": {
+        "Computer Science Teacher": 0.1,
+        "It Associate": 0.1,
+        "ML/AI Engineer": 0.1,
+        "Research Scientist": 0.1,
+        "Poling Clerk": 0.1,
+        "Intern": 0.2,
+        "Consultant": 0.1,
+        "Engineering Team Lead": 0.1,
+        "Junior Data Evangelist": 0.1
+    },
+    "It Associate": {
+        "Information Systems Assistant": 0.5,
+        "Quality Analyst/Document Control Specialist": 0.5
+    },
+    "Operations Group Manager": {
+        "Sdi Site Operations Manager": 1.0
+    },
+    "Sdi Site Operations Manager": {
+        "Corporate Process/Systems Engineering Manager": 1.0
+    },
+    "Research Assistant, Dreu Program": {
+        "Directed Study": 1.0
+    },
+    "Directed Study": {
+        "Research Assistant": 1.0
+    },
+    "Research Assistant": {
+        "Intern": 0.333,
+        "Technician": 0.111,
+        "ML/AI Engineer": 0.111,
+        "Software Engineer": 0.111,
+        "Instructor & Teaching Assistant": 0.111,
+        "Postdoctoral Research Fellow": 0.111,
+        "Head Freshmen Basketball Coach": 0.111
+    },
+    "Babysitter": {
+        "Dining Room Attendant": 1.0
+    },
+    "Project Administrator": {
+        "Project Administrator Engineering": 0.5,
+        "Support Manager": 0.5
+    },
+    "Project Administrator Engineering": {
+        "Accountant": 1.0
+    },
+    "Engineering Assistant": {
+        "Electrical Superintendent": 1.0
+    },
+    "Electrical Superintendent": {
+        "Engineering Assistant": 0.5,
+        "Engineering Services Manager": 0.5
+    },
+    "Senior Software Engineer": {
+        "Engineering Manager, Architect": 1.0
+    },
+    "Engineering Manager, Architect": {
+        "Engineering Manager": 1.0
+    },
+    "Academic Resource Advisor": {
+        "Customer Service Representative": 1.0
+    },
+    "Engineer": {
+        "Engineering Assistant": 1.0
+    },
+    "Mechanical Design Engineer": {
+        "Tutor": 1.0
+    },
+    "Tutor": {
+        "Intern": 0.333,
+        "Software Implementation Team Member": 0.333,
+        "Student Ambassador": 0.333
+    },
+    "Customer Service Representative / Call Center": {
+        "Customer Service Call Center Manager": 1.0
+    },
+    "Customer Service Call Center Manager": {
+        "Event Manager": 1.0
+    },
+    "Event Manager": {
+        "Business Development Manager": 1.0
+    },
+    "Auditor Ii": {
+        "Administrative Specialist Ii": 1.0
+    },
+    "Administrative Specialist Ii": {
+        "Accountant": 1.0
+    },
+    "Co-Founder Vp Of Business Development": {
+        "Vp Of Business Development": 1.0
+    },
+    "Biomedical Equipment Technician Ii": {
+        "Imaging Service Engineer": 1.0
+    },
+    "Imaging Service Engineer": {
+        "Clinical Engineering Manager": 1.0
+    },
+    "Support Manager": {
+        "Project Manager": 1.0
+    },
+    "System Technology Specialist": {
+        "Service Manager": 1.0
+    },
+    "Service Manager": {
+        "Business Development": 1.0
+    },
+    "Front-End Developer": {
+        "Mobile App Developer": 1.0
+    },
+    "Entry-Level Computer Support Specialist": {
+        "ML/AI Engineer": 1.0
+    },
+    "ML/AI Engineer": {
+        "Computer Scientist": 0.5,
+        "Software Engineer": 0.5
+    },
+    "Resident Liaison": {
+        "Marketing Director": 1.0
+    },
+    "Marketing Director": {
+        "Marketing/Outside Physician Rep": 1.0
+    },
+    "Marketing/Outside Physician Rep": {
+        "Business Development Manager": 1.0
+    },
+    "Bulk Teller": {
+        "Facilities Administrator": 1.0
+    },
+    "Facilities Administrator": {
+        "Facilities Temp": 0.263,
+        "Engineering Assistant": 0.737
+    },
+    "Facilities Temp": {
+        "Engineering Coordinator": 1.0
+    },
+    "Precision Machinist": {
+        "Project Manager": 1.0
+    },
+    "Accounting And Human Resources Manager": {
+        "Accounting Manager/Human Resources": 1.0
+    },
+    "Accounting Manager/Human Resources": {
+        "Independent Accounting Consultant": 1.0
+    },
+    "Independent Accounting Consultant": {
+        "Accountant": 1.0
+    },
+    "Electronic Technician": {
+        "Production Technician": 1.0
+    },
+    "Production Technician": {
+        "Self-Sustaining Engineering Technician": 1.0
+    },
+    "Electrical Engineering Technician And Pcb Layout Designer": {
+        "Electrical Engineering Lab Technician": 1.0
+    },
+    "Cto & Founder": {
+        "Independent Consultant": 1.0
+    },
+    "Independent Consultant": {
+        "Cto": 1.0
+    },
+    "Cto": {
+        "Vp Solutions Sales": 0.5,
+        "Vp Of Engineering And Operations": 0.5
+    },
+    "Vp Solutions Sales": {
+        "Vp Of Engineering": 1.0
+    },
+    "Vp Of Engineering": {
+        "Co-Founder And Coo": 1.0
+    },
+    "Co-Founder And Coo": {
+        "Cto": 1.0
+    },
+    "Vp Of Engineering And Operations": {
+        "Sr. Director Software Development": 1.0
+    },
+    "Sr. Director Software Development": {
+        "Director Of Engineering": 1.0
+    },
+    "Account Assistant": {
+        "Accountant": 1.0
+    },
+    "It Help Desk Support": {
+        "Software Engineer": 1.0
+    },
+    "Janitorial/Construction Laborer": {
+        "Laborer": 1.0
+    },
+    "Laborer": {
+        "Material Handler": 1.0
+    },
+    "Material Handler": {
+        "Engineering Technician": 1.0
+    },
+    "Financial Management Partner": {
+        "Accountant": 1.0
+    },
+    "Help Desk Technician": {
+        "Computer Technician": 0.333,
+        "Systems Administrator": 0.333,
+        "It Support Specialist": 0.333
+    },
+    "Computer Technician": {
+        "Computer Repair Technician": 1.0
+    },
+    "Sales Representative": {
+        "One-On-One Marketing Supervisor": 0.5,
+        "P&C Producer And Sales Agent": 0.5
+    },
+    "One-On-One Marketing Supervisor": {
+        "Regional Event Marketing Manager": 1.0
+    },
+    "Regional Event Marketing Manager": {
+        "Regional Manager; Consumer Engagement": 1.0
+    },
+    "Regional Manager; Consumer Engagement": {
+        "Partner; Business Development": 1.0
+    },
+    "Data Scientist": {
+        "Computer Vision Scientist": 0.5,
+        "Strategy Analyst": 0.5
+    },
+    "Concrete Finisher": {
+        "Service Technician": 1.0
+    },
+    "Service Technician": {
+        "Engineering Aide": 1.0
+    },
+    "Development Designer, Mechanical Engineer, Senior Mechanical Engineer": {
+        "Senior Converting Analyst": 1.0
+    },
+    "Senior Converting Analyst": {
+        "Converting Plant Engineer": 1.0
+    },
+    "Converting Plant Engineer": {
+        "Process & Tooling Engineer": 1.0
+    },
+    "Process & Tooling Engineer": {
+        "Supervisor Reliability Engineer": 1.0
+    },
+    "Supervisor Reliability Engineer": {
+        "Manager - Maintenance And Reliability": 1.0
+    },
+    "Manager - Maintenance And Reliability": {
+        "Engineering Manager": 1.0
+    },
+    "Manufacturing Engineer, Project Engineer, Sales Engineer, Product Development Engineer, And Manufacturing Engineering Manager": {
+        "Engineering Manager/Quality Manager": 1.0
+    },
+    "Project Engineer": {
+        "Assistant Program Manager": 0.25,
+        "Design Engineer": 0.25,
+        "Electrical Design Engineer": 0.25,
+        "Engineering Business Unit Leader": 0.25
+    },
+    "Assistant Program Manager": {
+        "Vice President": 1.0
+    },
+    "Vice President": {
+        "Engineering Supervisor": 1.0
+    },
+    "Combat Engineer": {
+        "Construction Engineering Supervisor": 1.0
+    },
+    "Quality Manager": {
+        "Director Of Sales": 1.0
+    },
+    "Director Of Sales": {
+        "Regional Account Manager": 1.0
+    },
+    "Regional Account Manager": {
+        "Director Business Development": 1.0
+    },
+    "Test Technician": {
+        "Assembler/Operator": 0.5,
+        "It Associate": 0.5
+    },
+    "Assembler/Operator": {
+        "Wafer Fab Technician": 1.0
+    },
+    "Wafer Fab Technician": {
+        "Lead Manufacturing Technician Production Supervisor": 1.0
+    },
+    "Lead Manufacturing Technician Production Supervisor": {
+        "Sr. Repair Technician": 1.0
+    },
+    "Sr. Repair Technician": {
+        "Engineering Technician": 1.0
+    },
+    "Teaching And Research Assistant": {
+        "Assistant Professor": 1.0
+    },
+    "Assistant Professor": {
+        "Visiting Assistant Professor": 0.333,
+        "Associate Professor": 0.333,
+        "Mechanical Engineering Tutor": 0.333
+    },
+    "Visiting Assistant Professor": {
+        "Assistant Professor": 1.0
+    },
+    "Associate Professor": {
+        "Director Of Graduate Studies": 1.0
+    },
+    "Director Of Graduate Studies": {
+        "Professor": 1.0
+    },
+    "Professor": {
+        "Professor Emerytus": 1.0
+    },
+    "Production Supervisor": {
+        "Rubber Chemical Division": 0.5,
+        "Department Supervisor/Planner": 0.5
+    },
+    "Rubber Chemical Division": {
+        "Intern": 1.0
+    },
+    "Secretary/Bookkeeper": {
+        "Office Manager/Bookkeeper": 1.0
+    },
+    "Office Manager/Bookkeeper": {
+        "Bookkeeper/Office Manager": 1.0
+    },
+    "Bookkeeper/Office Manager": {
+        "Assistant Controller": 1.0
+    },
+    "Assistant Controller": {
+        "Office Manager": 0.5,
+        "Accountant": 0.5
+    },
+    "Office Manager": {
+        "Office Manager/Restaurant Manager": 1.0
+    },
+    "Office Manager/Restaurant Manager": {
+        "Accountant": 1.0
+    },
+    "Senior Financial Analyst": {
+        "Accountant": 1.0
+    },
+    "Electrical Engineer": {
+        "Lead Electrical Engineer": 1.0
+    },
+    "Lead Electrical Engineer": {
+        "Lead Systems Engineer": 1.0
+    },
+    "Lead Systems Engineer": {
+        "Multi-Skilled Engineering Manager": 1.0
+    },
+    "Fw Developer": {
+        "Intern": 1.0
+    },
+    "Systems Administrator": {
+        "Computer Programmer": 1.0
+    },
+    "Cashier": {
+        "Branch Service Specialist": 0.824,
+        "Bank Clerk": 0.176
+    },
+    "Branch Service Specialist": {
+        "Accountant": 1.0
+    },
+    "Associate Systems Engineer": {
+        "Control Systems Engineer I / Ii": 1.0
+    },
+    "Control Systems Engineer I / Ii": {
+        "Systems Engineer Ii": 1.0
+    },
+    "Systems Engineer Ii": {
+        "Senior Engineer": 1.0
+    },
+    "Senior Engineer": {
+        "Engineering Supervisor": 1.0
+    },
+    "Engineering Supervisor": {
+        "Regional Engineering Manager": 1.0
+    },
+    "Manufacturing Engineer": {
+        "Senior Manufacturing Engineer": 0.5,
+        "Production Supervisor": 0.5
+    },
+    "Senior Manufacturing Engineer": {
+        "Project Manager": 1.0
+    },
+    "Aircraft Mechanic / Electrician / Avionics Technician": {
+        "Field Engineer/Maintenance Support Engineer": 1.0
+    },
+    "Field Engineer/Maintenance Support Engineer": {
+        "Project Manager": 1.0
+    },
+    "Talent Acquisition Consultant / Account Executive": {
+        "Business Development Manager": 1.0
+    },
+    "Instructor": {
+        "Adjunct Professor": 1.0
+    },
+    "Adjunct Professor": {
+        "Senior Manager": 1.0
+    },
+    "Senior Manager": {
+        "Founder/Principal Consultant": 1.0
+    },
+    "Founder/Principal Consultant": {
+        "Senior Engineering Program Manager": 1.0
+    },
+    "Unix Administrator Assistant": {
+        "Blog Writer": 1.0
+    },
+    "Controller": {
+        "Controller Assistant": 0.5,
+        "Accountant": 0.5
+    },
+    "Controller Assistant": {
+        "Bookkeeper": 1.0
+    },
+    "Bookkeeper": {
+        "Accountant": 1.0
+    },
+    "Researcher": {
+        "Intern": 1.0
+    },
+    "Tank Platoon Sergeant": {
+        "Senior Technical Support Specialist": 1.0
+    },
+    "Senior Technical Support Specialist": {
+        "Engineering Specialist": 1.0
+    },
+    "Executive Assistant": {
+        "Vp Sales And Marketing": 0.333,
+        "Region Coordinator": 0.333,
+        "Project Coordinator": 0.333
+    },
+    "Vp Sales And Marketing": {
+        "Sales And Marketing Manager": 1.0
+    },
+    "Sales And Marketing Manager": {
+        "Business Development Manager": 1.0
+    },
+    "Engineer I": {
+        "Project Engineer Ii": 1.0
+    },
+    "Project Engineer Ii": {
+        "Engineering Manager": 1.0
+    },
+    "Gearbox Design": {
+        "Reliability Engineering Analysis On Automotive Oil Pump": 1.0
+    },
+    "Reliability Engineering Analysis On Automotive Oil Pump": {
+        "Finite Element Analysis Of Industrial Robotic Assembly": 1.0
+    },
+    "Accounts Receivable & Collection Manager": {
+        "Accountant": 1.0
+    },
+    "Inside Sales Manager": {
+        "New Business Development Manager": 1.0
+    },
+    "Poling Clerk": {
+        "Tutor": 1.0
+    },
+    "Software Implementation Team Member": {
+        "Computer Technologist": 1.0
+    },
+    "Computer Technologist": {
+        "Technician And Instructor": 1.0
+    },
+    "It Support Specialist": {
+        "Computer Technician": 0.5,
+        "Systems Analyst": 0.5
+    },
+    "Business Cooperative Education Student- Customer Care": {
+        "Customer Service Professional": 1.0
+    },
+    "Customer Service Professional": {
+        "Administrative Technical Aide": 1.0
+    },
+    "Administrative Technical Aide": {
+        "Lighting Field Engineering Technician": 1.0
+    },
+    "Technical Support Engineer": {
+        "Windows Administrator": 1.0
+    },
+    "Windows Administrator": {
+        "It Analyst": 1.0
+    },
+    "It Analyst": {
+        "Software Engineer": 1.0
+    },
+    "Resident Advisor": {
+        "Member": 1.0
+    },
+    "Member": {
+        "Committee Chair": 1.0
+    },
+    "Project Lead": {
+        "Software Certification Analyst": 1.0
+    },
+    "Software Certification Analyst": {
+        "Qa Engineering Manager": 1.0
+    },
+    "Director, National And Strategic Accounts - Digital And Applied Imaging Group": {
+        "Vice President, Commercial Digital Services": 1.0
+    },
+    "Vice President, Commercial Digital Services": {
+        "Ceo And President": 1.0
+    },
+    "Ceo And President": {
+        "Director, Business Development": 1.0
+    },
+    "Accounting Tutor": {
+        "Advisory, Forensic And Audit Associate": 1.0
+    },
+    "Advisory, Forensic And Audit Associate": {
+        "Associate Fund Controller": 1.0
+    },
+    "Associate Fund Controller": {
+        "Accountant": 1.0
+    },
+    "Help Desk Support Analyst Ii": {
+        "Corporate Engineering Support Technician": 1.0
+    },
+    "Income Tax Preparer": {
+        "Graduate Assistant Of Economic Department": 1.0
+    },
+    "Graduate Assistant Of Economic Department": {
+        "Accountant": 1.0
+    },
+    "Assistant Manager": {
+        "General Manager": 1.0
+    },
+    "General Manager": {
+        "Inside Sales Representative": 0.5,
+        "Franchisee": 0.5
+    },
+    "Inside Sales Representative": {
+        "Director Of Business Development": 1.0
+    },
+    "Design Engineer": {
+        "Engineering Supervisor": 1.0
+    },
+    "Account Receivable Clerk": {
+        "Billing Associate": 1.0
+    },
+    "Billing Associate": {
+        "Proof Operator": 1.0
+    },
+    "Proof Operator": {
+        "Assistant Claim Approver": 1.0
+    },
+    "Assistant Claim Approver": {
+        "Accountant": 1.0
+    },
+    "Accounting Software Consultant": {
+        "General Merchandise Department Manager": 1.0
+    },
+    "General Merchandise Department Manager": {
+        "Accounting Manager": 1.0
+    },
+    "Accounting Manager": {
+        "Staffing Manager": 0.333,
+        "Accountant": 0.667
+    },
+    "Staffing Manager": {
+        "Business Manager": 1.0
+    },
+    "Business Manager": {
+        "District Administrative Manager": 1.0
+    },
+    "District Administrative Manager": {
+        "Accountant": 1.0
+    },
+    "Front Office Officer": {
+        "Accountant": 1.0
+    },
+    "Director Of Franchise Sales": {
+        "Director Of Business Development": 1.0
+    },
+    "Qa Tester": {
+        "Quality Assurance Technician": 1.0
+    },
+    "Quality Assurance Technician": {
+        "Network Systems Qa Tester": 1.0
+    },
+    "Network Systems Qa Tester": {
+        "Computer/Network Instructor": 1.0
+    },
+    "Computer/Network Instructor": {
+        "Test Technician": 1.0
+    },
+    "Quality Analyst/Document Control Specialist": {
+        "Engineering Technician": 1.0
+    },
+    "Graduate Researcher": {
+        "Research Assistant": 1.0
+    },
+    "Electrical Power Generation Equipment Repairer Technician": {
+        "Unmanned Aerial Vehicle (Uav) Maintenance Technician": 1.0
+    },
+    "Unmanned Aerial Vehicle (Uav) Maintenance Technician": {
+        "Generator Test Technician Iii": 1.0
+    },
+    "Generator Test Technician Iii": {
+        "Engineering Technician Iii": 1.0
+    },
+    "Branch Manager": {
+        "Owner": 1.0
+    },
+    "Owner": {
+        "Senior Sales Representative": 0.3,
+        "Assistant To Vice President": 0.7
+    },
+    "Senior Sales Representative": {
+        "Regional Publishing Consultant": 1.0
+    },
+    "Regional Publishing Consultant": {
+        "Sales Director": 1.0
+    },
+    "Sales Director": {
+        "Director Of Sales Operations And Business Development": 1.0
+    },
+    "Director Of Sales Operations And Business Development": {
+        "Director Of Business Development": 1.0
+    },
+    "Computer Programmer Analyst": {
+        "Computer Programmer": 1.0
+    },
+    "Computer Programmer": {
+        "Customer Care Consultant": 1.0
+    },
+    "Customer Care Consultant": {
+        "Financial Aid Accounting Administrator": 1.0
+    },
+    "Financial Aid Accounting Administrator": {
+        "Accountant": 1.0
+    },
+    "Facility Engineer": {
+        "Project Engineer": 1.0
+    },
+    "Electrical Design Engineer": {
+        "Engineering Supervisor": 1.0
+    },
+    "Senior Mortgage Specialist": {
+        "Marketing Manager": 1.0
+    },
+    "Marketing Manager": {
+        "Business Development / Sales Manager": 1.0
+    },
+    "Business Development / Sales Manager": {
+        "Senior Business Development Manager": 1.0
+    },
+    "Assistant Lecturer In Natural Resource Management": {
+        "Lecturer In Environmental Science And Technology": 1.0
+    },
+    "Lecturer In Environmental Science And Technology": {
+        "Engineering And Quality Technician": 1.0
+    },
+    "Data Engineer": {
+        "Automation Engineer": 0.5,
+        "Associate Medical Analyst": 0.5
+    },
+    "Microwave Communications Technician": {
+        "Electrician": 1.0
+    },
+    "Electrician": {
+        "Maintenance Technician": 1.0
+    },
+    "Maintenance Technician": {
+        "Maintenance Manager/Safety & Environmental Manager": 0.5,
+        "Engineering Technician V": 0.5
+    },
+    "Maintenance Manager/Safety & Environmental Manager": {
+        "Facility Supervisor": 1.0
+    },
+    "Facility Supervisor": {
+        "Project Manager": 1.0
+    },
+    "Value Stream Group Leader": {
+        "Process Technician": 1.0
+    },
+    "Process Technician": {
+        "Quality Engineer": 0.5,
+        "Engineering Manager": 0.5
+    },
+    "Quality Engineer": {
+        "Process Technician": 1.0
+    },
+    "Electrical Apprentice": {
+        "Electrical/Mechanical Foreman": 1.0
+    },
+    "Electrical/Mechanical Foreman": {
+        "Installation Technician": 1.0
+    },
+    "Installation Technician": {
+        "Maintenance Technician": 1.0
+    },
+    "Bank Clerk": {
+        "Accountant": 1.0
+    },
+    "Admissions Coordinator": {
+        "Office Coordinator": 1.0
+    },
+    "Office Coordinator": {
+        "Admissions Director": 1.0
+    },
+    "Admissions Director": {
+        "Corporate Associate / Hr Assistant": 1.0
+    },
+    "Corporate Associate / Hr Assistant": {
+        "Business Development & Marketing": 1.0
+    },
+    "Data Analyst": {
+        "Documentation Analyst": 1.0
+    },
+    "Documentation Analyst": {
+        "Business Development Analyst": 1.0
+    },
+    "Administrative & Finance Coordinator": {
+        "Accountant": 1.0
+    },
+    "P&C Producer And Sales Agent": {
+        "Business Development Consultant": 1.0
+    },
+    "Owner / President": {
+        "Lead Test Engineer": 1.0
+    },
+    "Lead Test Engineer": {
+        "Quality Assurance Manager": 1.0
+    },
+    "Quality Assurance Manager": {
+        "Director Of Quality Assurance": 1.0
+    },
+    "Director Of Quality Assurance": {
+        "Engineering Manager": 1.0
+    },
+    "Computer Teacher": {
+        "Teaching Assistant": 1.0
+    },
+    "Teaching Assistant": {
+        "Software Engineer": 0.5,
+        "Volunteer Math Tutor": 0.5
+    },
+    "Operations Technician": {
+        "Project Engineer": 1.0
+    },
+    "Sales Associate": {
+        "Benefits Clerk": 1.0
+    },
+    "Benefits Clerk": {
+        "Engineering Office Clerk": 1.0
+    },
+    "Sales Assistant": {
+        "Tutor": 1.0
+    },
+    "Graduate Research Assistant": {
+        "Patent Examiner": 1.0
+    },
+    "Patent Examiner": {
+        "Research Engineer": 1.0
+    },
+    "Research Engineer": {
+        "Process Engineer Ii": 1.0
+    },
+    "Process Engineer Ii": {
+        "Senior Engineer I": 1.0
+    },
+    "Senior Engineer I": {
+        "Senior Engineer Ii": 1.0
+    },
+    "Senior Engineer Ii": {
+        "Manager, Quality Engineering": 1.0
+    },
+    "Student Accounts Representative/Bookkeeper": {
+        "Accounting Instructor": 1.0
+    },
+    "Accounting Instructor": {
+        "Accounting Clerk B": 1.0
+    },
+    "Accounting Clerk B": {
+        "Accountant": 1.0
+    },
+    "Restaurant Operations Manager": {
+        "Stock Clerk": 1.0
+    },
+    "Stock Clerk": {
+        "Accounting Assistant": 1.0
+    },
+    "Accounting Assistant": {
+        "Accountant": 1.0
+    },
+    "Shift Manager": {
+        "Production Manager": 1.0
+    },
+    "Production Manager": {
+        "Skill Trainer": 0.5,
+        "Production Planner": 0.5
+    },
+    "Skill Trainer": {
+        "Route Sales Associate": 1.0
+    },
+    "Route Sales Associate": {
+        "Territory Sales Manager": 1.0
+    },
+    "Territory Sales Manager": {
+        "Senior Student Loan Consultant": 1.0
+    },
+    "Senior Student Loan Consultant": {
+        "Business Development Manager": 1.0
+    },
+    "Financial Service Representative/Back-Up Supervisor": {
+        "Accountant": 1.0
+    },
+    "Technical Support Specialists": {
+        "Thermal Technician": 1.0
+    },
+    "Thermal Technician": {
+        "Engineering Technician": 1.0
+    },
+    "Floor Manager": {
+        "Store Manager": 1.0
+    },
+    "Store Manager": {
+        "Business Development Manager": 0.5,
+        "Customer Service Rep": 0.5
+    },
+    "Business Development Manager": {
+        "Area Sales Executive": 1.0
+    },
+    "Area Sales Executive": {
+        "Business Development Manager": 1.0
+    },
+    "Project Coordinator/ Sales": {
+        "Product Marketing Specialist": 1.0
+    },
+    "Product Marketing Specialist": {
+        "Solutions Analyst": 1.0
+    },
+    "Solutions Analyst": {
+        "Business Development Executive": 1.0
+    },
+    "Captain": {
+        "Mentor": 1.0
+    },
+    "Church Administrator": {
+        "Accounting Clerk": 1.0
+    },
+    "Accounting Clerk": {
+        "Accountant": 1.0
+    },
+    "Medical Technologist": {
+        "Aml Compliance Officer": 1.0
+    },
+    "Aml Compliance Officer": {
+        "Accountant": 1.0
+    },
+    "Operator": {
+        "Industrial Electrician": 1.0
+    },
+    "Industrial Electrician": {
+        "Engineering Specialist": 1.0
+    },
+    "Training Coordinator": {
+        "Specialist, User Applications": 1.0
+    },
+    "Specialist, User Applications": {
+        "Clinical Administrator": 1.0
+    },
+    "Clinical Administrator": {
+        "Technical Support Coordinator": 1.0
+    },
+    "Technical Support Coordinator": {
+        "Executive Assistant": 1.0
+    },
+    "Region Coordinator": {
+        "Technology Coordinator": 1.0
+    },
+    "Technology Coordinator": {
+        "Business Development Coordinator": 1.0
+    },
+    "Junior Engineer": {
+        "Intern": 1.0
+    },
+    "Non-Commissioned Officer": {
+        "Assistant Service Manager": 1.0
+    },
+    "Assistant Service Manager": {
+        "Intern": 1.0
+    },
+    "Department Supervisor/Planner": {
+        "Production Manager": 1.0
+    },
+    "Production Planner": {
+        "Senior Manufacturing Project Engineer": 1.0
+    },
+    "Senior Manufacturing Project Engineer": {
+        "Engineering Planning Manager": 1.0
+    },
+    "Patient Service Representative": {
+        "General Manager": 1.0
+    },
+    "Franchisee": {
+        "Training & Operations Consultant": 1.0
+    },
+    "Training & Operations Consultant": {
+        "Director Of Finance & Accounts": 1.0
+    },
+    "Director Of Finance & Accounts": {
+        "Accountant": 1.0
+    },
+    "Business Client Relationship Manager": {
+        "Business Enterprise Risk Manager": 1.0
+    },
+    "Business Enterprise Risk Manager": {
+        "Business Development Analyst": 1.0
+    },
+    "Monogram Operator": {
+        "Surfacing Lab Technician": 1.0
+    },
+    "Surfacing Lab Technician": {
+        "Hard Coating Technician": 1.0
+    },
+    "Hard Coating Technician": {
+        "Hmc Hc Laboratory Assistant Iii": 1.0
+    },
+    "Hmc Hc Laboratory Assistant Iii": {
+        "Engineering Technician Ii": 1.0
+    },
+    "Sky Cap": {
+        "Engineering Assistance Supervisor": 1.0
+    },
+    "Engineering Assistance Supervisor": {
+        "Engineering Supervisor": 1.0
+    },
+    "Finance Manager": {
+        "Manager / New York State Licensed Real Estate Salesperson": 1.0
+    },
+    "Software Quality Assurance": {
+        "Senior Quality Assurance Analyst": 1.0
+    },
+    "Senior Quality Assurance Analyst": {
+        "Mail - Software Quality Engineer Ii": 1.0
+    },
+    "Mail - Software Quality Engineer Ii": {
+        "Qa Lead For Customer Care/Service Applications": 1.0
+    },
+    "Qa Lead For Customer Care/Service Applications": {
+        "Quality Assurance Engineering Manager": 1.0
+    },
+    "Quality Assurance Engineering Manager": {
+        "Qa Engineering Team Lead": 1.0
+    },
+    "Office Assistant": {
+        "Technical Support": 1.0
+    },
+    "Patient Relations Supervisor": {
+        "Athletic Coordinator": 1.0
+    },
+    "Athletic Coordinator": {
+        "Business Development Manager": 1.0
+    },
+    "Information Architect": {
+        "Business Systems Analyst": 1.0
+    },
+    "Business Systems Analyst": {
+        "Applications Specialist": 1.0
+    },
+    "Applications Specialist": {
+        "Business Process Analyst": 1.0
+    },
+    "Business Process Analyst": {
+        "Manager Engineering Process Manager": 1.0
+    },
+    "Manager Engineering Process Manager": {
+        "Manager Engineering Process Initiatives Manager": 1.0
+    },
+    "Manager Engineering Process Initiatives Manager": {
+        "Manager Engineering Manufacturing Systems Engineering Manager": 1.0
+    },
+    "Munitions Systems Journeyman": {
+        "Assembly/ Test Technician": 1.0
+    },
+    "Assembly/ Test Technician": {
+        "Engineering Lab Technician, Sr. Specialist": 1.0
+    },
+    "Engineering Lab Technician, Sr. Specialist": {
+        "Engineering Lab Technician": 1.0
+    },
+    "Electromechanical Technician": {
+        "Engineering Validation Test Technician": 1.0
+    },
+    "Engineering Validation Test Technician": {
+        "Engineering Lab Technician": 1.0
+    },
+    "Summer Trainee - Cloud Administration": {
+        "Intern": 1.0
+    },
+    "Distributed Computer Systems Analyst / Network Administrator": {
+        "Quality Engineering Analyst": 1.0
+    },
+    "Quality Engineering Analyst": {
+        "It Program Manager": 1.0
+    },
+    "It Program Manager": {
+        "Sr. Business Development Director": 1.0
+    },
+    "General Clerk": {
+        "Maintenance Administrator": 1.0
+    },
+    "Maintenance Administrator": {
+        "Special Clerk": 1.0
+    },
+    "Special Clerk": {
+        "Facilities Administrator": 1.0
+    },
+    "Project Coordinator": {
+        "Project Manager": 1.0
+    },
+    "Assistant To Vice President": {
+        "Accountant": 1.0
+    },
+    "Sr. Traffic Coordinator Ad Manager": {
+        "Project Manager": 1.0
+    },
+    "Managing Partner/Controller": {
+        "Financial Analyst": 1.0
+    },
+    "Revenue Cycle Analyst": {
+        "Accountant": 1.0
+    },
+    "Bartender": {
+        "Dispatch Assistant": 1.0
+    },
+    "Dispatch Assistant": {
+        "Assistant Office Manager": 1.0
+    },
+    "Assistant Office Manager": {
+        "Sr Administrative Assistant/Technologist": 1.0
+    },
+    "Sr Administrative Assistant/Technologist": {
+        "Engineering Technologist": 1.0
+    },
+    "Application And Marketing Engineer": {
+        "Engineering Manager": 1.0
+    },
+    "Regional Manager": {
+        "Relocation Consultant": 1.0
+    },
+    "Relocation Consultant": {
+        "Commercial Relocation Consultant": 0.5,
+        "Network Solutions Consultant": 0.5
+    },
+    "Commercial Relocation Consultant": {
+        "Director": 1.0
+    },
+    "Director": {
+        "Relocation Consultant": 1.0
+    },
+    "Network Solutions Consultant": {
+        "Business Development Manager": 1.0
+    },
+    "Financial Advisor": {
+        "Accountant": 1.0
+    },
+    "Corporate Tax Analyst": {
+        "Accountant": 1.0
+    },
+    "Systems Analyst": {
+        "Computer Engineer": 1.0
+    },
+    "Operations Specialist": {
+        "Technician": 1.0
+    },
+    "Technician": {
+        "Engineering Technician": 1.0
+    },
+    "Sales Consultant": {
+        "Intern": 1.0
+    },
+    "Business Development Sales Manager": {
+        "Used Car Manager": 1.0
+    },
+    "Used Car Manager": {
+        "Intern": 1.0
+    },
+    "Sponsorship & Exhibition Account Executive": {
+        "Business Development Manager": 1.0
+    },
+    "Senior Buyer / Program Manager": {
+        "Senior Account Manager": 1.0
+    },
+    "Senior Account Manager": {
+        "Regional Sales Manager": 1.0
+    },
+    "Regional Sales Manager": {
+        "Business Development Manager": 1.0
+    },
+    "Nanny": {
+        "Receptionist And Barista": 1.0
+    },
+    "Receptionist And Barista": {
+        "Receptionist": 1.0
+    },
+    "Receptionist": {
+        "Engineering Assistant": 0.5,
+        "Manager/Assistant Service Coordinator": 0.5
+    },
+    "Manager/Assistant Service Coordinator": {
+        "Nutrition Clerk": 1.0
+    },
+    "Nutrition Clerk": {
+        "Biomedical Engineering Technician Ii": 1.0
+    },
+    "Executive Receptionist": {
+        "Purchasing Clerk": 1.0
+    },
+    "Purchasing Clerk": {
+        "Environmental Secretary": 1.0
+    },
+    "Environmental Secretary": {
+        "Assistant Project Coordinator": 1.0
+    },
+    "Assistant Project Coordinator": {
+        "Project Manager": 1.0
+    },
+    "Supervisor, Accounts Control Branch": {
+        "Accountant": 1.0
+    },
+    "Chief, Accounts Payable Branch": {
+        "Chief, Recon And Reports Branch": 0.5,
+        "Chief, Reports Branch. Accounts Maintenance And Control": 0.5
+    },
+    "Chief, Recon And Reports Branch": {
+        "Chief, Accounts Payable Branch": 1.0
+    },
+    "Chief, Reports Branch. Accounts Maintenance And Control": {
+        "Accountant": 1.0
+    },
+    "Resource Advisor": {
+        "Accountant": 1.0
+    },
+    "General Ledger Specialist": {
+        "Accountant": 1.0
+    },
+    "Engineer Technician Iv": {
+        "Teller": 1.0
+    },
+    "Teller": {
+        "Medical Receptionist": 1.0
+    },
+    "Medical Receptionist": {
+        "Engineering Assistant": 1.0
+    },
+    "Manufacturing Quality Engineer": {
+        "Industrial Engineer": 1.0
+    },
+    "Industrial Engineer": {
+        "Intern": 1.0
+    },
+    "Production Lead / Process Operator": {
+        "Process Engineer And Manufacturing Staff": 1.0
+    },
+    "Process Engineer And Manufacturing Staff": {
+        "Process Engineering Technician Iii": 1.0
+    },
+    "Account Manager And Logistics Analyst": {
+        "Senior Analyst": 1.0
+    },
+    "Senior Analyst": {
+        "Operations Manager": 1.0
+    },
+    "Operations Manager": {
+        "Consultant": 1.0
+    },
+    "Operational Excellence Lead, Google Express": {
+        "Mathematics And Statistics Tutor": 1.0
+    },
+    "Mathematics And Statistics Tutor": {
+        "Teaching Assistant": 1.0
+    },
+    "Contracts Processor": {
+        "Accounts Receivable Administrator": 1.0
+    },
+    "Accounts Receivable Administrator": {
+        "Accountant": 1.0
+    },
+    "Head Freshmen Basketball Coach": {
+        "Research And Development Associate": 1.0
+    },
+    "Research And Development Associate": {
+        "Senior Capstone Project": 1.0
+    },
+    "Senior Capstone Project": {
+        "Manufacturing Technician": 1.0
+    },
+    "Manufacturing Technician": {
+        "Engineering Tech": 1.0
+    },
+    "Account Executive": {
+        "Seasonal Tax Advisor": 0.5,
+        "Business Development Manager": 0.5
+    },
+    "Seasonal Tax Advisor": {
+        "Assistant Controller": 1.0
+    },
+    "Accounting And Finance Supervisor": {
+        "Accountant": 1.0
+    },
+    "Customer Service Rep": {
+        "Accountant": 1.0
+    },
+    "Key Account Manager": {
+        "Sales Account Manager": 1.0
+    },
+    "Sales Account Manager": {
+        "Manager": 1.0
+    },
+    "Manager": {
+        "Senior Account Executive": 1.0
+    },
+    "Senior Account Executive": {
+        "Account Executive": 1.0
+    },
+    "Director Of Engineering": {
+        "Chief Engineer": 1.0
+    },
+    "Submariner": {
+        "Nuclear Inspector": 1.0
+    },
+    "Nuclear Inspector": {
+        "Chief Plant Engineer": 1.0
+    },
+    "Chief Plant Engineer": {
+        "Field Engineering Supervisor": 1.0
+    },
+    "Field Engineering Supervisor": {
+        "Facilities Engineering Manager": 1.0
+    },
+    "Security Officer": {
+        "Intern": 1.0
+    }
+}

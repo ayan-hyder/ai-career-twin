@@ -1,0 +1,25 @@
+{
+    "R2_Score": 0.23762705431254605,
+    "MAE": 35665.210074803595,
+    "RMSE": 53831.09704872267,
+    "feature_importances": {
+        "experience_years": 0.7025760002466261,
+        "work_setting_Onsite": 0.08548723648778134,
+        "title_category_Software Engineer": 0.06709688134799542,
+        "title_category_Other Specialists": 0.029313233953400023,
+        "title_category_Product/Project Manager": 0.019388674529843036,
+        "company_size": 0.0173721791794541,
+        "title_category_ML/AI Engineer": 0.017283728199474276,
+        "title_category_Software Developer": 0.013107112709433884,
+        "title_category_Data Analyst": 0.012331082269649988,
+        "title_category_Director/Lead": 0.008966978056533972,
+        "title_category_Data Scientist": 0.007178365890959577,
+        "work_setting_Remote": 0.005963117381203168,
+        "work_setting_Hybrid": 0.005461230758915438,
+        "title_category_Data Engineer": 0.004873495330082052,
+        "title_category_Consultant": 0.0036006836586475275
+    },
+    "dataset_total_samples": 36223,
+    "train_samples": 28978,
+    "test_samples": 7245
+}
